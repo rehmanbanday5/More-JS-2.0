@@ -1,0 +1,6 @@
+// var ka apna scope hai call it as a function and global scope 
+// let and const block scope 
+//  hoisting , if else , switch , loop 
+// weather app  
+// Hoisting => variables aur functions ki declarations execution se pehle memory mai load ho jati hain.
+               declaration sai pehle execute
